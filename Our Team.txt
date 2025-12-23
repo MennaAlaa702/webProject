@@ -1,0 +1,86 @@
+                                     
+                                                     Our Team : 
+
+
+   . Mariam Mohamed Ahmed                     . Habiba Ahmed Mohamed Mokhtar 
+
+   . Sara Alaa Mohamed                                . Mohammed Ashraf Mahmoud
+
+      --------------------------------------------------------------------
+
+                                             Shipment Website:
+
+   Name: Shippee
+    . Our idea is to create a website that organizes and manages the entire shipping process from start to finish.
+
+  .This website provides:
+  that lets users create, send, and track their shipments easily. We make delivery simple and fast from pickup to destination.
+  Driver task management, allowing drivers to receive and update deliveries through the system.
+  Admin dashboard for assigning drivers, managing orders, and monitoring performance.
+
+    --------------------------------------------------------------------
+                                                 pages:
+   1. Index.html (Home Page)
+
+  What it does: Main landing page.
+
+  Contents:
+
+  Short introduction about Shippee.
+
+ Links to other pages (About, Services, Contact).
+
+ Preview of main services (Create, Track, Delivery Team).
+
+ Video section about the company.
+    -----------
+    2. About.html
+
+  What it does: Tells visitors about the company.
+
+  Contents:
+
+  Company info, mission, and vision.
+
+  Optional team introduction or images.
+      -----------
+   3. Services.html
+
+What it does: Shows main services of Shippee.
+
+Contents:
+
+Three service boxes: Create Shipment, Track Shipment, Delivery Team.
+
+Each box has a button to go to the specific page.
+       -----------
+    4. Create.html
+
+What it does: Allows users to create a new shipment.
+
+Contents:
+
+Form to enter shipment details.
+
+Submit button to create shipment.
+       -----------
+     5. Track.html
+
+    What it does: Lets users track their shipment.
+
+    Contents:
+
+    Input field for shipment ID.
+
+  Button to check shipment status.
+
+
+   6. Delivery.html
+
+     What it does: Shows information about the delivery team.
+
+    Contents:
+
+   Photos and names of delivery team members.
+
+   Optional info about experience or training.

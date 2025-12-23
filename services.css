@@ -1,0 +1,52 @@
+ .services {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px 20px;
+        }
+
+        .box {
+            background: linear-gradient(135deg, #f8f8f8, #e0e0e0);
+            padding: 40px 30px;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .box h3 {
+            color: orangered;
+            font-size: 26px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .box p {
+            color: rgb(50, 50, 50);
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .box button {
+            background-color: orangered;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .box button:hover {
+            background-color: #ff5722;
+            transform: translateY(-3px);
+        }
+
+        .box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }

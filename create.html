@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Shipment</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="create.css">
+</head>
+<body>
+
+<section class="topbar">
+    <nav class="navbar">
+        <h1 class="logo">Shippee</h1>
+        <div class="nav-links">
+            <a href="index.htm">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="mailto:example@mail.com">Contact Us</a>
+        </div>
+    </nav>
+</section>
+
+<h2 style="text-align:center;">Create Shipment</h2>
+
+<form action="create.php" method="post" style="max-width:600px;margin:auto;" novalidate>
+    <h3>Sender Info</h3>
+    <input type="text" name="sender_name" placeholder="Full Name">
+    <span class="error" id="sender_name_error"></span><br>
+
+    <input type="email" name="sender_email" placeholder="Email">
+    <span class="error" id="sender_email_error"></span><br>
+
+    <input type="text" name="sender_phone" placeholder="Phone Number">
+    <span class="error" id="sender_phone_error"></span><br>
+
+    <input type="text" name="sender_address" placeholder="Address">
+    <span class="error" id="sender_address_error"></span><br>
+
+    <h3>Receiver Info</h3>
+    <input type="text" name="receiver_name" placeholder="Full Name">
+    <span class="error" id="receiver_name_error"></span><br>
+
+    <input type="email" name="receiver_email" placeholder="Email">
+    <span class="error" id="receiver_email_error"></span><br>
+
+    <input type="text" name="receiver_phone" placeholder="Phone Number">
+    <span class="error" id="receiver_phone_error"></span><br>
+
+    <input type="text" name="receiver_address" placeholder="Address">
+    <span class="error" id="receiver_address_error"></span><br>
+
+    <h3>Package Info</h3>
+    <input type="text" name="package_type" placeholder="Package Type">
+    <span class="error" id="package_type_error"></span><br>
+
+    <input type="text" name="weight" placeholder="Weight (kg)">
+    <span class="error" id="weight_error"></span><br><br>
+
+    <button type="submit">Create Shipment</button>
+</form>
+
+<footer>
+    <p>© 2025 Shippee Company</p>
+</footer>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+params.forEach((value, key) => {
+    const el = document.getElementById(key + "_error");
+    if (el) {
+        el.innerText = value;
+        el.style.color = "red";
+    }
+});
+</script>
+
+</body>
+</html>

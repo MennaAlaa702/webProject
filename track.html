@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Track Shipment</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="track.css">
+</head>
+<body>
+
+<section class="topbar">
+    <nav class="navbar">
+        <h1 class="logo">Shippee</h1>
+        <div class="nav-links">
+            <a href="index.htm">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="mailto:example@mail.com">Contact Us</a>
+        </div>
+    </nav>
+</section>
+
+<h2 style="text-align:center;">Track Your Shipment</h2>
+
+<form action="track.php" method="post" style="text-align:center;">
+   <input type="text"
+       id="track"
+       name="tracking_id"
+       placeholder="Enter Tracking ID"
+       oninput="numbersOnly(this)"
+       required>
+    <br><br>
+    <button type="submit">Track</button>
+</form>
+
+<footer>
+    <p>© 2025 Shippee Company</p>
+</footer>
+
+<script src="track.js"></script> 
+</body>
+</html>

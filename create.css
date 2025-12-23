@@ -1,0 +1,59 @@
+form {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+form h3 {
+    margin-bottom: 10px;
+    color: #ff5722;
+}
+
+
+input, textarea, select {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #ff5722;
+    outline: none;
+}
+
+
+button {
+    display: block;
+    width: 200px;
+    margin: 20px auto 0 auto;
+    padding: 10px 0;
+    background-color: #ff5722;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #e64a19;
+}
+
+
+.success-message {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+}
